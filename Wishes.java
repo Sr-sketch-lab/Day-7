@@ -11,7 +11,7 @@ public class Wishes {
 		if(city.equalsIgnoreCase("hyderabad")) {
 			System.out.println("Hello Hyderabadi.... Adab..");
 		}else {
-			if(city.equals("banglore")) {
+			if(city.equalsIgnoreCase("banglore")) {
 				System.out.println("Hello Kannadiga.... Namaskara..");
 			}else {
 				if(city.equals("chennai")) {
@@ -25,3 +25,8 @@ scanner.close();
 	}
 
 }
+
+
+//positive or negative or zero
+//talktime less than 100 minutes basic plan talktime >100 and <300
+//standard 
